@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 30 33% 96%;
+    --foreground: 0 0% 7%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 7%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 7%;
+    --primary: 0 0% 0%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 30 20% 93%;
+    --secondary-foreground: 0 0% 33%;
+    --muted: 30 20% 93%;
+    --muted-foreground: 0 0% 53%;
+    --accent: 28 43% 64%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 28 24% 84%;
+    --input: 28 24% 84%;
+    --ring: 28 43% 64%;
+    --radius: 0.625rem;
+    --font-heading: 'Cormorant Garamond', Georgia, serif;
+    --font-body: 'Inter', -apple-system, sans-serif;
+    --font-code: 'Space Grotesk', 'Inter', sans-serif;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    font-family: var(--font-body);
+    background-color: #FCF6F0;
+    color: #111111;
+  }
+}
+
+@keyframes tonePulse {
+  0%   { opacity: 1; transform: scaleY(1); }
+  50%  { opacity: 0.6; transform: scaleY(1.5); }
+  100% { opacity: 1; transform: scaleY(1); }
+}
+
+.tone-bar.active-match {
+  animation: tonePulse 0.4s ease;
+  transform-origin: bottom center;
+}

@@ -1,0 +1,844 @@
+{
+  "colors": [
+    {
+      "code": "1.0",
+      "level": 1,
+      "tone": "NATURAL",
+      "family": "NATURALI",
+      "names": {
+        "en": "Black",
+        "ar": "أسود",
+        "it": "Nero",
+        "ru": "Черный"
+      },
+      "image": "/assets/swatches/1.0.jpg",
+      "coverage": "100%"
+    },
+    {
+      "code": "2.0",
+      "level": 2,
+      "tone": "NATURAL",
+      "family": "NATURALI",
+      "names": {
+        "en": "Very Dark Brown",
+        "ar": "بني غامق جداً",
+        "it": "Bruno",
+        "ru": "Очень темно-коричневый"
+      },
+      "image": "/assets/swatches/2.0.jpg",
+      "coverage": "100%"
+    },
+    {
+      "code": "3.0",
+      "level": 3,
+      "tone": "NATURAL",
+      "family": "NATURALI",
+      "names": {
+        "en": "Dark Brown",
+        "ar": "بني غامق",
+        "it": "Castano Scuro",
+        "ru": "Темно-коричневый"
+      },
+      "image": "/assets/swatches/3.0.jpg",
+      "coverage": "100%"
+    },
+    {
+      "code": "4.0",
+      "level": 4,
+      "tone": "NATURAL",
+      "family": "NATURALI",
+      "names": {
+        "en": "Brown",
+        "ar": "بني",
+        "it": "Castano",
+        "ru": "Коричневый"
+      },
+      "image": "/assets/swatches/4.0.jpg",
+      "coverage": "100%"
+    },
+    {
+      "code": "5.0",
+      "level": 5,
+      "tone": "NATURAL",
+      "family": "NATURALI",
+      "names": {
+        "en": "Light Brown",
+        "ar": "بني فاتح",
+        "it": "Castano Chiaro",
+        "ru": "Светло-коричневый"
+      },
+      "image": "/assets/swatches/5.0.jpg",
+      "coverage": "100%"
+    },
+    {
+      "code": "5.1",
+      "level": 5,
+      "tone": "ASH",
+      "family": "CENERE",
+      "names": {
+        "en": "Light Ash Brown",
+        "ar": "بني رمادي فاتح",
+        "it": "Castano Chiaro Cenere",
+        "ru": "Светло-пепельно-коричневый"
+      },
+      "image": "/assets/swatches/5.1.jpg",
+      "coverage": "100%"
+    },
+    {
+      "code": "5.3",
+      "level": 5,
+      "tone": "GOLD",
+      "family": "DORATI",
+      "names": {
+        "en": "Light Golden Brown",
+        "ar": "بني ذهبي فاتح",
+        "it": "Castano Chiaro Dorato",
+        "ru": "Светло-золотисто-коричневый"
+      },
+      "image": "/assets/swatches/5.3.jpg",
+      "coverage": "100%"
+    },
+    {
+      "code": "5.4",
+      "level": 5,
+      "tone": "COPPER",
+      "family": "RAME",
+      "names": {
+        "en": "Light Copper Brown",
+        "ar": "بني نحاسي فاتح",
+        "it": "Castano Chiaro Rame",
+        "ru": "Светло-медно-коричневый"
+      },
+      "image": "/assets/swatches/5.4.jpg",
+      "coverage": "100%"
+    },
+    {
+      "code": "5.5",
+      "level": 5,
+      "tone": "RED",
+      "family": "ROSSI",
+      "names": {
+        "en": "Light Red Brown",
+        "ar": "بني أحمر فاتح",
+        "it": "Castano Chiaro Rosso",
+        "ru": "Светло-красно-коричневый"
+      },
+      "image": "/assets/swatches/5.5.jpg",
+      "coverage": "100%"
+    },
+    {
+      "code": "5.20",
+      "level": 5,
+      "tone": "VIOLET",
+      "family": "VIOLA",
+      "names": {
+        "en": "Light Violet Brown",
+        "ar": "بني بنفسجي فاتح",
+        "it": "Castano Chiaro Violino",
+        "ru": "Светло-фиолетово-коричневый"
+      },
+      "image": "/assets/swatches/5.20.jpg",
+      "coverage": "100%"
+    },
+    {
+      "code": "5.62",
+      "level": 5,
+      "tone": "RED",
+      "family": "ROSSI",
+      "names": {
+        "en": "Light Red Irisé Brown",
+        "ar": "بني أحمر إيريسيه فاتح",
+        "it": "Castano Chiaro Rosso Irise",
+        "ru": "Светло-красно-ирисированный"
+      },
+      "image": "/assets/swatches/5.62.jpg",
+      "coverage": "100%"
+    },
+    {
+      "code": "6.0",
+      "level": 6,
+      "tone": "NATURAL",
+      "family": "NATURALI",
+      "names": {
+        "en": "Dark Blonde",
+        "ar": "أشقر داكن",
+        "it": "Biondo Scuro",
+        "ru": "Темный блонд"
+      },
+      "image": "/assets/swatches/6.0.jpg",
+      "coverage": "100%"
+    },
+    {
+      "code": "6.1",
+      "level": 6,
+      "tone": "ASH",
+      "family": "CENERE",
+      "names": {
+        "en": "Dark Ash Blonde",
+        "ar": "أشقر رمادي داكن",
+        "it": "Biondo Scuro Cenere",
+        "ru": "Темно-пепельный блонд"
+      },
+      "image": "/assets/swatches/6.1.jpg",
+      "coverage": "100%"
+    },
+    {
+      "code": "6.2",
+      "level": 6,
+      "tone": "VIOLET",
+      "family": "IRISE",
+      "names": {
+        "en": "Dark Violet Blonde",
+        "ar": "أشقر بنفسجي داكن",
+        "it": "Biondo Scuro Violino",
+        "ru": "Темно-фиолетовый блонд"
+      },
+      "image": "/assets/swatches/6.2.jpg",
+      "coverage": "100%"
+    },
+    {
+      "code": "6.3",
+      "level": 6,
+      "tone": "GOLD",
+      "family": "DORATI",
+      "names": {
+        "en": "Dark Golden Blonde",
+        "ar": "أشقر ذهبي داكن",
+        "it": "Biondo Scuro Dorato",
+        "ru": "Темно-золотистый блонд"
+      },
+      "image": "/assets/swatches/6.3.jpg",
+      "coverage": "100%"
+    },
+    {
+      "code": "6.34",
+      "level": 6,
+      "tone": "GOLD",
+      "family": "DORATI",
+      "names": {
+        "en": "Dark Golden Copper Blonde",
+        "ar": "أشقر نحاسي ذهبي داكن",
+        "it": "Biondo Scuro Dorato Rame",
+        "ru": "Темный золотисто-медный"
+      },
+      "image": "/assets/swatches/6.34.jpg",
+      "coverage": "100%"
+    },
+    {
+      "code": "6.4",
+      "level": 6,
+      "tone": "COPPER",
+      "family": "RAME",
+      "names": {
+        "en": "Dark Copper Blonde",
+        "ar": "أشقر نحاسي داكن",
+        "it": "Biondo Scuro Rame",
+        "ru": "Темно-медный блонд"
+      },
+      "image": "/assets/swatches/6.4.jpg",
+      "coverage": "100%"
+    },
+    {
+      "code": "6.6",
+      "level": 6,
+      "tone": "RED",
+      "family": "ROSSI",
+      "names": {
+        "en": "Dark Red Blonde",
+        "ar": "أشقر أحمر داكن",
+        "it": "Biondo Scuro Rosso",
+        "ru": "Темно-красный блонд"
+      },
+      "image": "/assets/swatches/6.6.jpg",
+      "coverage": "100%"
+    },
+    {
+      "code": "6.7",
+      "level": 6,
+      "tone": "NATURAL",
+      "family": "TABACCO",
+      "names": {
+        "en": "Dark Tobacco Blonde",
+        "ar": "أشقر تبغي داكن",
+        "it": "Biondo Scuro Tabacco",
+        "ru": "Темно-табачный блонд"
+      },
+      "image": "/assets/swatches/6.7.jpg",
+      "coverage": "100%"
+    },
+    {
+      "code": "6.73",
+      "level": 6,
+      "tone": "GOLD",
+      "family": "TABACCO",
+      "names": {
+        "en": "Dark Tobacco Golden Blonde",
+        "ar": "أشقر ذهبي تبغي داكن",
+        "it": "Biondo Scuro Tabacco Dorato",
+        "ru": "Темный табачно-золотой"
+      },
+      "image": "/assets/swatches/6.73.jpg",
+      "coverage": "100%"
+    },
+    {
+      "code": "7.0",
+      "level": 7,
+      "tone": "NATURAL",
+      "family": "NATURALI",
+      "names": {
+        "en": "Blonde",
+        "ar": "أشقر",
+        "it": "Biondo",
+        "ru": "Блонд"
+      },
+      "image": "/assets/swatches/7.0.jpg",
+      "coverage": "80%"
+    },
+    {
+      "code": "7.1",
+      "level": 7,
+      "tone": "ASH",
+      "family": "CENERE",
+      "names": {
+        "en": "Ash Blonde",
+        "ar": "أشقر رمادي",
+        "it": "Biondo Cenere",
+        "ru": "Пепельный блонд"
+      },
+      "image": "/assets/swatches/7.1.jpg",
+      "coverage": "80%"
+    },
+    {
+      "code": "7.2",
+      "level": 7,
+      "tone": "VIOLET",
+      "family": "IRISE",
+      "names": {
+        "en": "Irisé Blonde",
+        "ar": "أشقر إيريسيه",
+        "it": "Biondo Irise",
+        "ru": "Ирисированный блонд"
+      },
+      "image": "/assets/swatches/7.2.jpg",
+      "coverage": "80%"
+    },
+    {
+      "code": "7.3",
+      "level": 7,
+      "tone": "GOLD",
+      "family": "DORATI",
+      "names": {
+        "en": "Golden Blonde",
+        "ar": "أشقر ذهبي",
+        "it": "Biondo Dorato",
+        "ru": "Золотистый блонд"
+      },
+      "image": "/assets/swatches/7.3.jpg",
+      "coverage": "80%"
+    },
+    {
+      "code": "7.23",
+      "level": 7,
+      "tone": "VIOLET",
+      "family": "IRISE",
+      "names": {
+        "en": "Irisé Golden Blonde",
+        "ar": "أشقر ذهبي إيريسيه",
+        "it": "Biondo Irise Dorato",
+        "ru": "Ирисированно-золотистый"
+      },
+      "image": "/assets/swatches/7.23.jpg",
+      "coverage": "80%"
+    },
+    {
+      "code": "7.31",
+      "level": 7,
+      "tone": "GOLD",
+      "family": "DORATI",
+      "names": {
+        "en": "Golden Ash Blonde",
+        "ar": "أشقر رمادي ذهبي",
+        "it": "Biondo Dorato Cenere",
+        "ru": "Золотисто-пепельный блонд"
+      },
+      "image": "/assets/swatches/7.31.jpg",
+      "coverage": "80%"
+    },
+    {
+      "code": "7.32",
+      "level": 7,
+      "tone": "GOLD",
+      "family": "BEIGE",
+      "names": {
+        "en": "Golden Beige Blonde",
+        "ar": "أشقر بيج ذهبي",
+        "it": "Biondo Dorato Beige",
+        "ru": "Золотисто-бежевый блонд"
+      },
+      "image": "/assets/swatches/7.32.jpg",
+      "coverage": "80%"
+    },
+    {
+      "code": "7.35",
+      "level": 7,
+      "tone": "GOLD",
+      "family": "RAME",
+      "names": {
+        "en": "Golden Mahogany Blonde",
+        "ar": "أشقر ماهوجني ذهبي",
+        "it": "Biondo Dorato Mogano",
+        "ru": "Золотисто-махагоновый"
+      },
+      "image": "/assets/swatches/7.35.jpg",
+      "coverage": "80%"
+    },
+    {
+      "code": "7.4",
+      "level": 7,
+      "tone": "COPPER",
+      "family": "RAME",
+      "names": {
+        "en": "Copper Blonde",
+        "ar": "أشقر نحاسي",
+        "it": "Biondo Rame",
+        "ru": "Медный блонд"
+      },
+      "image": "/assets/swatches/7.4.jpg",
+      "coverage": "80%"
+    },
+    {
+      "code": "7.43",
+      "level": 7,
+      "tone": "COPPER",
+      "family": "RAME",
+      "names": {
+        "en": "Copper Golden Blonde",
+        "ar": "أشقر ذهبي نحاسي",
+        "it": "Biondo Rame Dorato",
+        "ru": "Медно-золотистый блонд"
+      },
+      "image": "/assets/swatches/7.43.jpg",
+      "coverage": "80%"
+    },
+    {
+      "code": "7.5",
+      "level": 7,
+      "tone": "RED",
+      "family": "ROSSI",
+      "names": {
+        "en": "Red Blonde",
+        "ar": "أشقر أحمر",
+        "it": "Biondo Rosso",
+        "ru": "Красный блонд"
+      },
+      "image": "/assets/swatches/7.5.jpg",
+      "coverage": "80%"
+    },
+    {
+      "code": "8.0",
+      "level": 8,
+      "tone": "NATURAL",
+      "family": "NATURALI",
+      "names": {
+        "en": "Light Blonde",
+        "ar": "أشقر فاتح",
+        "it": "Biondo Chiaro",
+        "ru": "Светлый блонд"
+      },
+      "image": "/assets/swatches/8.0.jpg",
+      "coverage": "60%"
+    },
+    {
+      "code": "8.03",
+      "level": 8,
+      "tone": "NATURAL",
+      "family": "NATURALI",
+      "names": {
+        "en": "Natural Warm Light Blonde",
+        "ar": "أشقر فاتح دافئ طبيعي",
+        "it": "Biondo Chiaro Naturale Caldo",
+        "ru": "Теплый натуральный светлый"
+      },
+      "image": "/assets/swatches/8.03.jpg",
+      "coverage": "60%"
+    },
+    {
+      "code": "8.1",
+      "level": 8,
+      "tone": "ASH",
+      "family": "CENERE",
+      "names": {
+        "en": "Light Ash Blonde",
+        "ar": "أشقر رمادي فاتح",
+        "it": "Biondo Chiaro Cenere",
+        "ru": "Светло-пепельный блонд"
+      },
+      "image": "/assets/swatches/8.1.jpg",
+      "coverage": "60%"
+    },
+    {
+      "code": "8.13",
+      "level": 8,
+      "tone": "ASH",
+      "family": "CENERE",
+      "names": {
+        "en": "Light Ash Golden Blonde",
+        "ar": "أشقر ذهبي رمادي فاتح",
+        "it": "Biondo Chiaro Cenere Dorato",
+        "ru": "Светлый пепельно-золотистый"
+      },
+      "image": "/assets/swatches/8.13.jpg",
+      "coverage": "60%"
+    },
+    {
+      "code": "8.2",
+      "level": 8,
+      "tone": "VIOLET",
+      "family": "IRISE",
+      "names": {
+        "en": "Light Irisé Blonde",
+        "ar": "أشقر إيريسيه فاتح",
+        "it": "Biondo Chiaro Irise",
+        "ru": "Светлый ирисированный"
+      },
+      "image": "/assets/swatches/8.2.jpg",
+      "coverage": "60%"
+    },
+    {
+      "code": "8.3",
+      "level": 8,
+      "tone": "GOLD",
+      "family": "DORATI",
+      "names": {
+        "en": "Light Golden Blonde",
+        "ar": "أشقر ذهبي فاتح",
+        "it": "Biondo Chiaro Dorato",
+        "ru": "Светло-золотистый блонд"
+      },
+      "image": "/assets/swatches/8.3.jpg",
+      "coverage": "60%"
+    },
+    {
+      "code": "8.31",
+      "level": 8,
+      "tone": "GOLD",
+      "family": "BEIGE",
+      "names": {
+        "en": "Light Golden Ash Blonde",
+        "ar": "أشقر رمادي ذهبي فاتح",
+        "it": "Biondo Chiaro Dorato Cenere",
+        "ru": "Светлый золотисто-пепельный"
+      },
+      "image": "/assets/swatches/8.31.jpg",
+      "coverage": "60%"
+    },
+    {
+      "code": "8.32",
+      "level": 8,
+      "tone": "GOLD",
+      "family": "BEIGE",
+      "names": {
+        "en": "Light Beige Blonde",
+        "ar": "أشقر بيج فاتح",
+        "it": "Biondo Chiaro Beige",
+        "ru": "Светло-бежевый блонд"
+      },
+      "image": "/assets/swatches/8.32.jpg",
+      "coverage": "60%"
+    },
+    {
+      "code": "8.34",
+      "level": 8,
+      "tone": "COPPER",
+      "family": "RAME",
+      "names": {
+        "en": "Light Golden Copper Blonde",
+        "ar": "أشقر نحاسي ذهبي فاتح",
+        "it": "Biondo Chiaro Dorato Rame",
+        "ru": "Светлый золотисто-медный"
+      },
+      "image": "/assets/swatches/8.34.jpg",
+      "coverage": "60%"
+    },
+    {
+      "code": "8.4",
+      "level": 8,
+      "tone": "COPPER",
+      "family": "RAME",
+      "names": {
+        "en": "Light Copper Blonde",
+        "ar": "أشقر نحاسي فاتح",
+        "it": "Biondo Chiaro Rame",
+        "ru": "Светло-медный блонд"
+      },
+      "image": "/assets/swatches/8.4.jpg",
+      "coverage": "60%"
+    },
+    {
+      "code": "8.43",
+      "level": 8,
+      "tone": "COPPER",
+      "family": "RAME",
+      "names": {
+        "en": "Light Copper Golden Blonde",
+        "ar": "أشقر ذهبي نحاسي فاتح",
+        "it": "Biondo Chiaro Rame Dorato",
+        "ru": "Светлый медно-золотистый"
+      },
+      "image": "/assets/swatches/8.43.jpg",
+      "coverage": "60%"
+    },
+    {
+      "code": "8.44",
+      "level": 8,
+      "tone": "COPPER",
+      "family": "RAME",
+      "names": {
+        "en": "Light Intense Copper Blonde",
+        "ar": "أشقر نحاسي مكثف فاتح",
+        "it": "Biondo Chiaro Rame Intenso",
+        "ru": "Светлый интенсивно-медный"
+      },
+      "image": "/assets/swatches/8.44.jpg",
+      "coverage": "60%"
+    },
+    {
+      "code": "8.71",
+      "level": 8,
+      "tone": "ASH",
+      "family": "TABACCO",
+      "names": {
+        "en": "Light Tobacco Ash Blonde",
+        "ar": "أشقر رمادي تبغي فاتح",
+        "it": "Biondo Chiaro Tabacco Cenere",
+        "ru": "Светлый табачно-пепельный"
+      },
+      "image": "/assets/swatches/8.71.jpg",
+      "coverage": "60%"
+    },
+    {
+      "code": "9.0",
+      "level": 9,
+      "tone": "NATURAL",
+      "family": "NATURALI",
+      "names": {
+        "en": "Very Light Blonde",
+        "ar": "أشقر فاتح جداً",
+        "it": "Biondo Chiarissimo",
+        "ru": "Очень светлый блонд"
+      },
+      "image": "/assets/swatches/9.0.jpg",
+      "coverage": "40%"
+    },
+    {
+      "code": "9.01",
+      "level": 9,
+      "tone": "ASH",
+      "family": "CENERE",
+      "names": {
+        "en": "Very Light Natural Ash Blonde",
+        "ar": "أشقر رمادي طبيعي فاتح جداً",
+        "it": "Biondo Chiarissimo Cenere Naturale",
+        "ru": "Очень светлый нат-пепельный"
+      },
+      "image": "/assets/swatches/9.01.jpg",
+      "coverage": "40%"
+    },
+    {
+      "code": "9.1",
+      "level": 9,
+      "tone": "ASH",
+      "family": "CENERE",
+      "names": {
+        "en": "Very Light Ash Blonde",
+        "ar": "أشقر رمادي فاتح جداً",
+        "it": "Biondo Chiarissimo Cenere",
+        "ru": "Очень светлый пепельный"
+      },
+      "image": "/assets/swatches/9.1.jpg",
+      "coverage": "40%"
+    },
+    {
+      "code": "9.13",
+      "level": 9,
+      "tone": "GOLD",
+      "family": "CENERE",
+      "names": {
+        "en": "Very Light Golden Ash Blonde",
+        "ar": "أشقر رمادي ذهبي فاتح جداً",
+        "it": "Biondo Chiarissimo Cenere Dorato",
+        "ru": "Очень светлый зол-пепельный"
+      },
+      "image": "/assets/swatches/9.13.jpg",
+      "coverage": "40%"
+    },
+    {
+      "code": "9.2",
+      "level": 9,
+      "tone": "VIOLET",
+      "family": "IRISE",
+      "names": {
+        "en": "Very Light Irisé Blonde",
+        "ar": "أشقر إيريسيه فاتح جداً",
+        "it": "Biondo Chiarissimo Irise",
+        "ru": "Очень светлый ирисированный"
+      },
+      "image": "/assets/swatches/9.2.jpg",
+      "coverage": "40%"
+    },
+    {
+      "code": "9.3",
+      "level": 9,
+      "tone": "GOLD",
+      "family": "DORATI",
+      "names": {
+        "en": "Very Light Golden Blonde",
+        "ar": "أشقر ذهبي فاتح جداً",
+        "it": "Biondo Chiarissimo Dorato",
+        "ru": "Очень светлый золотистый"
+      },
+      "image": "/assets/swatches/9.3.jpg",
+      "coverage": "40%"
+    },
+    {
+      "code": "9.32",
+      "level": 9,
+      "tone": "GOLD",
+      "family": "BEIGE",
+      "names": {
+        "en": "Very Light Beige Blonde",
+        "ar": "أشقر بيج فاتح جداً",
+        "it": "Biondo Chiarissimo Beige",
+        "ru": "Очень светлый бежевый"
+      },
+      "image": "/assets/swatches/9.32.jpg",
+      "coverage": "40%"
+    },
+    {
+      "code": "9.4",
+      "level": 9,
+      "tone": "COPPER",
+      "family": "RAME",
+      "names": {
+        "en": "Very Light Copper Blonde",
+        "ar": "أشقر نحاسي فاتح جداً",
+        "it": "Biondo Chiarissimo Rame",
+        "ru": "Очень светлый медный"
+      },
+      "image": "/assets/swatches/9.4.jpg",
+      "coverage": "40%"
+    },
+    {
+      "code": "9.7",
+      "level": 9,
+      "tone": "NATURAL",
+      "family": "TABACCO",
+      "names": {
+        "en": "Very Light Tobacco Blonde",
+        "ar": "أشقر تبغي فاتح جداً",
+        "it": "Biondo Chiarissimo Tabacco",
+        "ru": "Очень светлый табачный"
+      },
+      "image": "/assets/swatches/9.7.jpg",
+      "coverage": "40%"
+    },
+    {
+      "code": "10.0",
+      "level": 10,
+      "tone": "NATURAL",
+      "family": "NATURALI",
+      "names": {
+        "en": "Extra Light Blonde",
+        "ar": "أشقر فاتح extra",
+        "it": "Biondo Chiarissimo Extra",
+        "ru": "Экстра светлый блонд"
+      },
+      "image": "/assets/swatches/10.0.jpg",
+      "coverage": "20%"
+    },
+    {
+      "code": "10.1",
+      "level": 10,
+      "tone": "ASH",
+      "family": "CENERE",
+      "names": {
+        "en": "Extra Light Ash Blonde",
+        "ar": "أشقر رمادي فاتح extra",
+        "it": "Biondo Chiarissimo Extra Cenere",
+        "ru": "Экстра светлый пепельный"
+      },
+      "image": "/assets/swatches/10.1.jpg",
+      "coverage": "20%"
+    },
+    {
+      "code": "10.3",
+      "level": 10,
+      "tone": "GOLD",
+      "family": "DORATI",
+      "names": {
+        "en": "Extra Light Golden Blonde",
+        "ar": "أشقر ذهبي فاتح extra",
+        "it": "Biondo Chiarissimo Extra Dorato",
+        "ru": "Экстра светлый золотистый"
+      },
+      "image": "/assets/swatches/10.3.jpg",
+      "coverage": "20%"
+    },
+    {
+      "code": "4.3",
+      "level": 4,
+      "tone": "GOLD",
+      "family": "DORATI",
+      "names": {
+        "en": "Medium Golden Brown",
+        "ar": "بني ذهبي متوسط",
+        "it": "Castano Dorato",
+        "ru": "Средний золотисто-коричневый"
+      },
+      "image": "/assets/swatches/4.3.jpg",
+      "coverage": "100%"
+    },
+    {
+      "code": "4.4",
+      "level": 4,
+      "tone": "COPPER",
+      "family": "RAME",
+      "names": {
+        "en": "Medium Copper Brown",
+        "ar": "بني نحاسي متوسط",
+        "it": "Castano Rame",
+        "ru": "Средний медно-коричневый"
+      },
+      "image": "/assets/swatches/4.4.jpg",
+      "coverage": "100%"
+    },
+    {
+      "code": "4.5",
+      "level": 4,
+      "tone": "RED",
+      "family": "ROSSI",
+      "names": {
+        "en": "Medium Red Brown",
+        "ar": "بني أحمر متوسط",
+        "it": "Castano Rosso",
+        "ru": "Средний красно-коричневый"
+      },
+      "image": "/assets/swatches/4.5.jpg",
+      "coverage": "100%"
+    },
+    {
+      "code": "4.62",
+      "level": 4,
+      "tone": "RED",
+      "family": "ROSSI",
+      "names": {
+        "en": "Medium Red Irisé Brown",
+        "ar": "بني أحمر إيريسيه متوسط",
+        "it": "Castano Rosso Irise",
+        "ru": "Средний красно-ирисированный"
+      },
+      "image": "/assets/swatches/4.62.jpg",
+      "coverage": "100%"
+    }
+  ]
+}
